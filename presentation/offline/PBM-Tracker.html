@@ -72,6 +72,11 @@
       <div id="epics"></div>
     </div>
 
+    <div class="panel">
+      <div class="panel-head">Tasks (onda 3)</div>
+      <div id="tasks"></div>
+    </div>
+
     <footer>
       Portal offline do Gestor · Regenerar <code>const PBM</code> a partir de <code>docs/backlog/manifest.json</code> em cada publicação.
     </footer>
@@ -86,16 +91,16 @@
         project: "Hello World — Piloto Metodologia",
         prd: "docs/PRD-hello-world-piloto.md",
         backlogMode: "git-only",
-        state: "Onda 2 publicada",
-        version: "0.3.0",
+        state: "Onda 3 publicada",
+        version: "0.4.0",
         date: "2026-08-03",
-        publishCommit: "ca0b946",
-        orderHint: "Onda 3 — Tasks (gate Analista)"
+        publishCommit: "PENDING",
+        orderHint: "Execução — Plano Técnico por Task (gate Analista)"
       },
       waves: [
         { id: 1, name: "Epics + Features", approver: "Gestor", approvedBy: "Gestor", date: "2026-08-03", published: true, status: "aprovada" },
         { id: 2, name: "Requirements", approver: "Gestor", approvedBy: "Gestor", date: "2026-08-03", published: true, status: "aprovada" },
-        { id: 3, name: "Tasks", approver: "Analista", approvedBy: "", date: "", published: false, status: "autorizada" }
+        { id: 3, name: "Tasks", approver: "Analista", approvedBy: "Analista", date: "2026-08-03", published: true, status: "aprovada" }
       ],
       epics: [
         {
@@ -124,7 +129,14 @@
           ]
         }
       ],
-      requirementTotal: 24
+      requirementTotal: 24,
+      tasks: [
+        { id: "T-01", title: "Scaffold, lógica pura e testes unitários", path: "docs/backlog/tasks/T-01-scaffold-logica-testes.md", deps: "—", state: "publicado" },
+        { id: "T-02", title: "UI de saudação, formulário e limpar", path: "docs/backlog/tasks/T-02-ui-saudacao-formulario.md", deps: "T-01", state: "publicado" },
+        { id: "T-03", title: "Persistência em localStorage", path: "docs/backlog/tasks/T-03-persistencia-localstorage.md", deps: "T-02", state: "publicado" },
+        { id: "T-04", title: "Layout, marca e seção Sobre o piloto", path: "docs/backlog/tasks/T-04-layout-sobre-piloto.md", deps: "T-02", state: "publicado" },
+        { id: "T-05", title: "Documentação de execução local", path: "docs/backlog/tasks/T-05-documentacao-execucao.md", deps: "T-01", state: "publicado" }
+      ]
     };
 
     const TRACKER = { brandMark: "P", brandColor: "#ff5a00" };
@@ -140,12 +152,14 @@
     const reqCount = PBM.requirementTotal || PBM.epics.reduce(function (n, e) {
       return n + e.features.reduce(function (m, f) { return m + (f.requirementCount || 0); }, 0);
     }, 0);
+    const taskCount = (PBM.tasks || []).length;
     const approvedWaves = PBM.waves.filter(function (w) { return w.status === "aprovada" || w.published; }).length;
 
     document.getElementById("kpis").innerHTML = [
       ["Epics", epicCount],
       ["Features", featCount],
       ["Requirements", reqCount],
+      ["Tasks", taskCount],
       ["Ondas publicadas", approvedWaves + "/3"]
     ].map(function (row) {
       return "<div class=\"kpi\"><small>" + row[0] + "</small><strong>" + row[1] + "</strong></div>";
@@ -166,6 +180,12 @@
           return "<details class=\"epic\" open><summary>" + e.id + " — " + e.title + "</summary>" + feats + "</details>";
         }).join("")
       : "<div class=\"empty\">Nenhum Epic ainda — aguardando PRD aprovado e onda 1.</div>";
+
+    document.getElementById("tasks").innerHTML = (PBM.tasks && PBM.tasks.length)
+      ? PBM.tasks.map(function (t) {
+          return "<div class=\"feat\"><span><strong>" + t.id + "</strong> " + t.title + "</span><code>deps: " + t.deps + " · " + t.path + " · " + t.state + "</code></div>";
+        }).join("")
+      : "<div class=\"empty\">Nenhuma Task — aguardando onda 3.</div>";
   })();
   </script>
 </body>

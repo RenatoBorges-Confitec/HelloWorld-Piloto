@@ -3,10 +3,10 @@
 - **Projeto:** Hello World — Piloto Metodologia
 - **PRD de origem:** `docs/PRD-hello-world-piloto.md` (v1.0 — aprovado 2026-08-03)
 - **Perfil backlog:** `git-only`
-- **Estado:** Onda 2 publicada
-- **Versão:** 0.3.0
+- **Estado:** Onda 3 publicada
+- **Versão:** 0.4.0
 - **Data publicação:** 2026-08-03
-- **Commit publicação:** `ca0b946`
+- **Commit publicação:** *(preencher após commit)*
 
 > **Export gerado** a partir de `docs/backlog/manifest.json`. Fonte operacional: fragmentos em `docs/backlog/`.
 
@@ -42,7 +42,7 @@
 
 ## Onda 2 — Requirements
 
-**Gate:** Gestor · **Status:** Publicada · **Data:** 2026-08-03 · **Total:** 24 REQs
+**Gate:** Gestor · **Status:** Publicada · **Data:** 2026-08-03 · **Total:** 24 REQs · **Commit:** `ca0b946`
 
 | Feature | Fragmento | Requirements |
 |---------|-----------|--------------|
@@ -58,4 +58,16 @@
 
 ## Onda 3 — Tasks
 
-*(Próxima fase — decomposição por Requirement, gate Analista.)*
+**Gate:** Analista · **Status:** Publicada · **Data:** 2026-08-03 · **Total:** 5 Tasks · **Cobertura:** 24/24 REQs
+
+| Task | Título | Features | Fragmento | Deps |
+|------|--------|----------|-----------|------|
+| T-01 | Scaffold, lógica pura e testes unitários | E1-F1, E1-F2, E3-F1 | `tasks/T-01-scaffold-logica-testes.md` | — |
+| T-02 | UI de saudação, formulário e limpar | E1-F1, E1-F2 | `tasks/T-02-ui-saudacao-formulario.md` | T-01 |
+| T-03 | Persistência em localStorage | E1-F3 | `tasks/T-03-persistencia-localstorage.md` | T-02 |
+| T-04 | Layout, marca e seção Sobre o piloto | E2-F1, E2-F2 | `tasks/T-04-layout-sobre-piloto.md` | T-02 |
+| T-05 | Documentação de execução local | E3-F2 | `tasks/T-05-documentacao-execucao.md` | T-01 |
+
+**Ordem de execução:** T-01 → T-02 → T-03 → T-04 → T-05
+
+**Próxima fase:** Plano Técnico (Task a Task) → revisão Analista → implementação.

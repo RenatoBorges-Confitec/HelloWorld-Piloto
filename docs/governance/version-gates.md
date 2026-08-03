@@ -7,7 +7,7 @@
 | PRD aprovado | 2026-08-03 | `9876883` | Gestor | — |
 | Backlog onda 1 | 2026-08-03 | `a9bf3a2` | Gestor | Publicar Git |
 | Backlog onda 2 — todas Features | 2026-08-03 | `ca0b946` | Gestor | Publicar Git |
-| Backlog onda 3 — Requirement [id] | | | Analista | Publicar Git |
+| Backlog onda 3 — Tasks T-01…T-05 | 2026-08-03 | *(após commit)* | Analista | Publicar Git |
 | Plano Técnico — Task [id] | | | Analista | — |
 | Implementação — Task [id] | | | Analista | — |
 
@@ -17,3 +17,4 @@
 |---|---|---|---|---|
 | 2026-08-03 | `a9bf3a2` | Onda 1 — E1–E3 + 7 Features | atualizado | sim |
 | 2026-08-03 | `ca0b946` | Onda 2 — 24 REQs / 7 Features | atualizado | sim |
+| 2026-08-03 | *(após commit)* | Onda 3 — 5 Tasks / 24 REQs | atualizado | sim |
