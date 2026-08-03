@@ -86,44 +86,45 @@
         project: "Hello World — Piloto Metodologia",
         prd: "docs/PRD-hello-world-piloto.md",
         backlogMode: "git-only",
-        state: "Onda 1 publicada",
-        version: "0.2.0",
+        state: "Onda 2 publicada",
+        version: "0.3.0",
         date: "2026-08-03",
-        publishCommit: "a9bf3a2",
-        orderHint: "Onda 2 — Requirements por Feature"
+        publishCommit: "",
+        orderHint: "Onda 3 — Tasks (gate Analista)"
       },
       waves: [
         { id: 1, name: "Epics + Features", approver: "Gestor", approvedBy: "Gestor", date: "2026-08-03", published: true, status: "aprovada" },
-        { id: 2, name: "Requirements", approver: "Gestor", approvedBy: "", date: "", published: false, status: "autorizada" },
-        { id: 3, name: "Tasks", approver: "Analista", approvedBy: "", date: "", published: false, status: "bloqueada" }
+        { id: 2, name: "Requirements", approver: "Gestor", approvedBy: "Gestor", date: "2026-08-03", published: true, status: "aprovada" },
+        { id: 3, name: "Tasks", approver: "Analista", approvedBy: "", date: "", published: false, status: "autorizada" }
       ],
       epics: [
         {
           id: "E1",
           title: "Experiência de boas-vindas",
           features: [
-            { id: "E1-F1", title: "Componente de saudação dinâmica", path: "docs/backlog/features/E1-F1-saudacao-dinamica.md", state: "publicado" },
-            { id: "E1-F2", title: "Formulário de nome e validação básica", path: "docs/backlog/features/E1-F2-formulario-nome.md", state: "publicado" },
-            { id: "E1-F3", title: "Persistência em localStorage", path: "docs/backlog/features/E1-F3-persistencia-localstorage.md", state: "publicado" }
+            { id: "E1-F1", title: "Componente de saudação dinâmica", path: "docs/backlog/features/E1-F1-saudacao-dinamica.md", state: "publicado", requirementsPath: "docs/backlog/requirements/E1-F1.md", requirementCount: 3 },
+            { id: "E1-F2", title: "Formulário de nome e validação básica", path: "docs/backlog/features/E1-F2-formulario-nome.md", state: "publicado", requirementsPath: "docs/backlog/requirements/E1-F2.md", requirementCount: 5 },
+            { id: "E1-F3", title: "Persistência em localStorage", path: "docs/backlog/features/E1-F3-persistencia-localstorage.md", state: "publicado", requirementsPath: "docs/backlog/requirements/E1-F3.md", requirementCount: 4 }
           ]
         },
         {
           id: "E2",
           title: "Conteúdo e identidade do piloto",
           features: [
-            { id: "E2-F1", title: "Layout e identidade visual", path: "docs/backlog/features/E2-F1-layout-identidade-visual.md", state: "publicado" },
-            { id: "E2-F2", title: "Seção \"Sobre o piloto\"", path: "docs/backlog/features/E2-F2-secao-sobre-piloto.md", state: "publicado" }
+            { id: "E2-F1", title: "Layout e identidade visual", path: "docs/backlog/features/E2-F1-layout-identidade-visual.md", state: "publicado", requirementsPath: "docs/backlog/requirements/E2-F1.md", requirementCount: 3 },
+            { id: "E2-F2", title: "Seção \"Sobre o piloto\"", path: "docs/backlog/features/E2-F2-secao-sobre-piloto.md", state: "publicado", requirementsPath: "docs/backlog/requirements/E2-F2.md", requirementCount: 3 }
           ]
         },
         {
           id: "E3",
           title: "Qualidade e entrega",
           features: [
-            { id: "E3-F1", title: "Testes unitários da lógica de saudação", path: "docs/backlog/features/E3-F1-testes-unitarios.md", state: "publicado" },
-            { id: "E3-F2", title: "Documentação de execução local", path: "docs/backlog/features/E3-F2-documentacao-execucao.md", state: "publicado" }
+            { id: "E3-F1", title: "Testes unitários da lógica de saudação", path: "docs/backlog/features/E3-F1-testes-unitarios.md", state: "publicado", requirementsPath: "docs/backlog/requirements/E3-F1.md", requirementCount: 3 },
+            { id: "E3-F2", title: "Documentação de execução local", path: "docs/backlog/features/E3-F2-documentacao-execucao.md", state: "publicado", requirementsPath: "docs/backlog/requirements/E3-F2.md", requirementCount: 3 }
           ]
         }
-      ]
+      ],
+      requirementTotal: 24
     };
 
     const TRACKER = { brandMark: "P", brandColor: "#ff5a00" };
@@ -136,13 +137,16 @@
 
     const epicCount = PBM.epics.length;
     const featCount = PBM.epics.reduce(function (n, e) { return n + e.features.length; }, 0);
+    const reqCount = PBM.requirementTotal || PBM.epics.reduce(function (n, e) {
+      return n + e.features.reduce(function (m, f) { return m + (f.requirementCount || 0); }, 0);
+    }, 0);
     const approvedWaves = PBM.waves.filter(function (w) { return w.status === "aprovada" || w.published; }).length;
 
     document.getElementById("kpis").innerHTML = [
       ["Epics", epicCount],
       ["Features", featCount],
-      ["Ondas publicadas", approvedWaves + "/3"],
-      ["Commit", PBM.meta.publishCommit || "—"]
+      ["Requirements", reqCount],
+      ["Ondas publicadas", approvedWaves + "/3"]
     ].map(function (row) {
       return "<div class=\"kpi\"><small>" + row[0] + "</small><strong>" + row[1] + "</strong></div>";
     }).join("");
@@ -156,7 +160,8 @@
     document.getElementById("epics").innerHTML = PBM.epics.length
       ? PBM.epics.map(function (e) {
           var feats = e.features.map(function (f) {
-            return "<div class=\"feat\"><span><strong>" + f.id + "</strong> " + f.title + "</span><code>" + (f.path || "") + " · " + f.state + "</code></div>";
+            var reqInfo = f.requirementCount ? " · " + f.requirementCount + " REQs" : "";
+            return "<div class=\"feat\"><span><strong>" + f.id + "</strong> " + f.title + "</span><code>" + (f.requirementsPath || f.path || "") + reqInfo + " · " + f.state + "</code></div>";
           }).join("");
           return "<details class=\"epic\" open><summary>" + e.id + " — " + e.title + "</summary>" + feats + "</details>";
         }).join("")

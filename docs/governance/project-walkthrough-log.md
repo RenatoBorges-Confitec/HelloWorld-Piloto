@@ -25,6 +25,7 @@
 | 8 | 2026-08-03 | Onda 1 | **Gate Gestor — aprovado** | Gestor | `a9bf3a2` | Checklist completo; publicação git-only |
 | 9 | 2026-08-03 | Onda 2 | Rascunho Requirements (7 Features, 24 REQs) | — | — | `docs/backlog/requirements/` |
 | 10 | 2026-08-03 | Onda 2 | Apresentação HTML para revisão | — | — | `presentation/offline/Wave2-Review.html` |
+| 11 | 2026-08-03 | Onda 2 | **Gate Gestor — aprovado** | Gestor | *(pendente commit)* | 24 REQs; publicação git-only |
 
 ---
 

@@ -3,10 +3,10 @@
 - **Projeto:** Hello World — Piloto Metodologia
 - **PRD de origem:** `docs/PRD-hello-world-piloto.md` (v1.0 — aprovado 2026-08-03)
 - **Perfil backlog:** `git-only`
-- **Estado:** Onda 1 publicada
-- **Versão:** 0.2.0
+- **Estado:** Onda 2 publicada
+- **Versão:** 0.3.0
 - **Data publicação:** 2026-08-03
-- **Commit publicação:** `a9bf3a2`
+- **Commit publicação:** *(preenchido após commit)*
 
 > **Export gerado** a partir de `docs/backlog/manifest.json`. Fonte operacional: fragmentos em `docs/backlog/`.
 
@@ -14,44 +14,48 @@
 
 ## Onda 1 — Epics + Features
 
-**Gate:** Gestor · **Status:** Publicada · **Data:** 2026-08-03
+**Gate:** Gestor · **Status:** Publicada · **Commit:** `a9bf3a2`
 
 ### E1 — Experiência de boas-vindas
 
-`docs/backlog/epics/E1-experiencia-boas-vindas.md` · PRD: RF-01, RF-03, RF-04, RF-08
-
-| Feature | Título | Fragmento | PRD |
-|---------|--------|-----------|-----|
-| E1-F1 | Componente de saudação dinâmica | `features/E1-F1-saudacao-dinamica.md` | RF-01, RF-03, RNF-06 |
-| E1-F2 | Formulário de nome e validação básica | `features/E1-F2-formulario-nome.md` | RF-02, RF-07, RF-08 |
-| E1-F3 | Persistência em localStorage | `features/E1-F3-persistencia-localstorage.md` | RF-04, RNF-03 |
+| Feature | Título | Fragmento |
+|---------|--------|-----------|
+| E1-F1 | Componente de saudação dinâmica | `features/E1-F1-saudacao-dinamica.md` |
+| E1-F2 | Formulário de nome e validação básica | `features/E1-F2-formulario-nome.md` |
+| E1-F3 | Persistência em localStorage | `features/E1-F3-persistencia-localstorage.md` |
 
 ### E2 — Conteúdo e identidade do piloto
 
-`docs/backlog/epics/E2-conteudo-identidade.md` · PRD: RF-05, RF-06
-
-| Feature | Título | Fragmento | PRD |
-|---------|--------|-----------|-----|
-| E2-F1 | Layout e identidade visual | `features/E2-F1-layout-identidade-visual.md` | § 5.1, RNF-01, RNF-02 |
-| E2-F2 | Seção "Sobre o piloto" | `features/E2-F2-secao-sobre-piloto.md` | RF-05, RF-06 |
+| Feature | Título | Fragmento |
+|---------|--------|-----------|
+| E2-F1 | Layout e identidade visual | `features/E2-F1-layout-identidade-visual.md` |
+| E2-F2 | Seção "Sobre o piloto" | `features/E2-F2-secao-sobre-piloto.md` |
 
 ### E3 — Qualidade e entrega
 
-`docs/backlog/epics/E3-qualidade-entrega.md` · PRD: RNF-04, RNF-05, § 11
-
-| Feature | Título | Fragmento | PRD |
-|---------|--------|-----------|-----|
-| E3-F1 | Testes unitários da lógica de saudação | `features/E3-F1-testes-unitarios.md` | RNF-05, § 11 |
-| E3-F2 | Documentação de execução local | `features/E3-F2-documentacao-execucao.md` | § 5.1, § 11 |
+| Feature | Título | Fragmento |
+|---------|--------|-----------|
+| E3-F1 | Testes unitários da lógica de saudação | `features/E3-F1-testes-unitarios.md` |
+| E3-F2 | Documentação de execução local | `features/E3-F2-documentacao-execucao.md` |
 
 ---
 
 ## Onda 2 — Requirements
 
-*(Próxima fase — decomposição por Feature, gate Gestor.)*
+**Gate:** Gestor · **Status:** Publicada · **Data:** 2026-08-03 · **Total:** 24 REQs
+
+| Feature | Fragmento | Requirements |
+|---------|-----------|--------------|
+| E1-F1 | `requirements/E1-F1.md` | REQ-E1-F1-01, REQ-E1-F1-02, REQ-E1-F1-03 |
+| E1-F2 | `requirements/E1-F2.md` | REQ-E1-F2-01 … REQ-E1-F2-05 |
+| E1-F3 | `requirements/E1-F3.md` | REQ-E1-F3-01 … REQ-E1-F3-04 |
+| E2-F1 | `requirements/E2-F1.md` | REQ-E2-F1-01 … REQ-E2-F1-03 |
+| E2-F2 | `requirements/E2-F2.md` | REQ-E2-F2-01 … REQ-E2-F2-03 |
+| E3-F1 | `requirements/E3-F1.md` | REQ-E3-F1-01 … REQ-E3-F1-03 |
+| E3-F2 | `requirements/E3-F2.md` | REQ-E3-F2-01 … REQ-E3-F2-03 |
 
 ---
 
 ## Onda 3 — Tasks
 
-*(Aguardando onda 2.)*
+*(Próxima fase — decomposição por Requirement, gate Analista.)*
