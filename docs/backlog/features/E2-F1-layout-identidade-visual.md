@@ -4,7 +4,7 @@
 |-------|--------|
 | **ID** | E2-F1 |
 | **Epic** | E2 — Conteúdo e identidade do piloto |
-| **Estado** | Rascunho (onda 1) |
+| **Estado** | Publicado (onda 1) |
 | **PRD** | § 5.1 (itens 1, 5), RNF-01, RNF-02 |
 
 ## Descrição

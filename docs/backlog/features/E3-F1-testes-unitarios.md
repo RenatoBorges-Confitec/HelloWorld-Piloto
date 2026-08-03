@@ -4,7 +4,7 @@
 |-------|--------|
 | **ID** | E3-F1 |
 | **Epic** | E3 — Qualidade e entrega |
-| **Estado** | Rascunho (onda 1) |
+| **Estado** | Publicado (onda 1) |
 | **PRD** | RNF-05, § 11 |
 
 ## Descrição

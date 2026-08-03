@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **ID** | E2 |
-| **Estado** | Rascunho (onda 1) |
+| **Estado** | Publicado (onda 1) |
 | **PRD** | § 5.1 (itens 4–5), § 6 (RF-05, RF-06) |
 | **Objetivo** | Comunicar propósito do piloto com identidade visual mínima e layout responsivo |
 

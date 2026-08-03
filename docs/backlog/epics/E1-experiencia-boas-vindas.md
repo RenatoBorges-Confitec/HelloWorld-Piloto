@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **ID** | E1 |
-| **Estado** | Rascunho (onda 1) |
+| **Estado** | Publicado (onda 1) |
 | **PRD** | § 5.1, § 6 (RF-01…RF-04, RF-07, RF-08) |
 | **Objetivo** | Entregar saudação personalizável, entrada de nome e persistência local |
 

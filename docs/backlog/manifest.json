@@ -2,8 +2,106 @@
   "project": "Hello World — Piloto Metodologia",
   "backlogMode": "git-only",
   "prd": "docs/PRD-hello-world-piloto.md",
-  "currentWave": 0,
-  "publishedAt": null,
+  "currentWave": 1,
+  "publishedAt": "2026-08-03",
   "publishCommit": null,
-  "items": []
+  "items": [
+    {
+      "type": "epic",
+      "id": "E1",
+      "title": "Experiência de boas-vindas",
+      "path": "docs/backlog/epics/E1-experiencia-boas-vindas.md",
+      "state": "publicado",
+      "wave": 1,
+      "prd": ["RF-01", "RF-03", "RF-04", "RF-08"]
+    },
+    {
+      "type": "feature",
+      "id": "E1-F1",
+      "epicId": "E1",
+      "title": "Componente de saudação dinâmica",
+      "path": "docs/backlog/features/E1-F1-saudacao-dinamica.md",
+      "state": "publicado",
+      "wave": 1,
+      "prd": ["RF-01", "RF-03", "RNF-06"]
+    },
+    {
+      "type": "feature",
+      "id": "E1-F2",
+      "epicId": "E1",
+      "title": "Formulário de nome e validação básica",
+      "path": "docs/backlog/features/E1-F2-formulario-nome.md",
+      "state": "publicado",
+      "wave": 1,
+      "prd": ["RF-02", "RF-07", "RF-08"]
+    },
+    {
+      "type": "feature",
+      "id": "E1-F3",
+      "epicId": "E1",
+      "title": "Persistência em localStorage",
+      "path": "docs/backlog/features/E1-F3-persistencia-localstorage.md",
+      "state": "publicado",
+      "wave": 1,
+      "prd": ["RF-04", "RNF-03"]
+    },
+    {
+      "type": "epic",
+      "id": "E2",
+      "title": "Conteúdo e identidade do piloto",
+      "path": "docs/backlog/epics/E2-conteudo-identidade.md",
+      "state": "publicado",
+      "wave": 1,
+      "prd": ["RF-05", "RF-06"]
+    },
+    {
+      "type": "feature",
+      "id": "E2-F1",
+      "epicId": "E2",
+      "title": "Layout e identidade visual",
+      "path": "docs/backlog/features/E2-F1-layout-identidade-visual.md",
+      "state": "publicado",
+      "wave": 1,
+      "prd": ["§ 5.1", "RNF-01", "RNF-02"]
+    },
+    {
+      "type": "feature",
+      "id": "E2-F2",
+      "epicId": "E2",
+      "title": "Seção \"Sobre o piloto\"",
+      "path": "docs/backlog/features/E2-F2-secao-sobre-piloto.md",
+      "state": "publicado",
+      "wave": 1,
+      "prd": ["RF-05", "RF-06"]
+    },
+    {
+      "type": "epic",
+      "id": "E3",
+      "title": "Qualidade e entrega",
+      "path": "docs/backlog/epics/E3-qualidade-entrega.md",
+      "state": "publicado",
+      "wave": 1,
+      "prd": ["RNF-04", "RNF-05", "§ 11"]
+    },
+    {
+      "type": "feature",
+      "id": "E3-F1",
+      "epicId": "E3",
+      "title": "Testes unitários da lógica de saudação",
+      "path": "docs/backlog/features/E3-F1-testes-unitarios.md",
+      "state": "publicado",
+      "wave": 1,
+      "prd": ["RNF-05", "§ 11"]
+    },
+    {
+      "type": "feature",
+      "id": "E3-F2",
+      "epicId": "E3",
+      "title": "Documentação de execução local",
+      "path": "docs/backlog/features/E3-F2-documentacao-execucao.md",
+      "state": "publicado",
+      "wave": 1,
+      "prd": ["§ 5.1", "§ 11"]
+    }
+  ]
 }

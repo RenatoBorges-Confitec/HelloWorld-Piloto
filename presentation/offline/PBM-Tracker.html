@@ -84,20 +84,46 @@
     const PBM = {
       meta: {
         project: "Hello World — Piloto Metodologia",
-        prd: "—",
+        prd: "docs/PRD-hello-world-piloto.md",
         backlogMode: "git-only",
-        state: "Rascunho",
-        version: "0.1.0",
+        state: "Onda 1 publicada",
+        version: "0.2.0",
         date: "2026-08-03",
         publishCommit: "",
-        orderHint: "Elaborar PRD → onda 1"
+        orderHint: "Onda 2 — Requirements por Feature"
       },
       waves: [
-        { id: 1, name: "Epics + Features", approver: "Gestor", approvedBy: "", date: "", published: false, status: "pendente" },
-        { id: 2, name: "Requirements", approver: "Gestor", approvedBy: "", date: "", published: false, status: "bloqueada" },
+        { id: 1, name: "Epics + Features", approver: "Gestor", approvedBy: "Gestor", date: "2026-08-03", published: true, status: "aprovada" },
+        { id: 2, name: "Requirements", approver: "Gestor", approvedBy: "", date: "", published: false, status: "autorizada" },
         { id: 3, name: "Tasks", approver: "Analista", approvedBy: "", date: "", published: false, status: "bloqueada" }
       ],
-      epics: []
+      epics: [
+        {
+          id: "E1",
+          title: "Experiência de boas-vindas",
+          features: [
+            { id: "E1-F1", title: "Componente de saudação dinâmica", path: "docs/backlog/features/E1-F1-saudacao-dinamica.md", state: "publicado" },
+            { id: "E1-F2", title: "Formulário de nome e validação básica", path: "docs/backlog/features/E1-F2-formulario-nome.md", state: "publicado" },
+            { id: "E1-F3", title: "Persistência em localStorage", path: "docs/backlog/features/E1-F3-persistencia-localstorage.md", state: "publicado" }
+          ]
+        },
+        {
+          id: "E2",
+          title: "Conteúdo e identidade do piloto",
+          features: [
+            { id: "E2-F1", title: "Layout e identidade visual", path: "docs/backlog/features/E2-F1-layout-identidade-visual.md", state: "publicado" },
+            { id: "E2-F2", title: "Seção \"Sobre o piloto\"", path: "docs/backlog/features/E2-F2-secao-sobre-piloto.md", state: "publicado" }
+          ]
+        },
+        {
+          id: "E3",
+          title: "Qualidade e entrega",
+          features: [
+            { id: "E3-F1", title: "Testes unitários da lógica de saudação", path: "docs/backlog/features/E3-F1-testes-unitarios.md", state: "publicado" },
+            { id: "E3-F2", title: "Documentação de execução local", path: "docs/backlog/features/E3-F2-documentacao-execucao.md", state: "publicado" }
+          ]
+        }
+      ]
     };
 
     const TRACKER = { brandMark: "P", brandColor: "#ff5a00" };

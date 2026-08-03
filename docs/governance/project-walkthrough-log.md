@@ -20,6 +20,9 @@
 | 3 | 2026-08-03 | PRD | **Gate Gestor — aprovado** | Gestor | `9876883` | Checklist completo; sem observações |
 | 4 | 2026-08-03 | Onda 1 | Rascunho Epics E1–E3 + 7 Features | — | — | Fragmentos em `docs/backlog/` |
 | 5 | 2026-08-03 | Onda 1 | Apresentação HTML para revisão | — | — | `presentation/offline/Wave1-Review.html` |
+| 6 | 2026-08-03 | Onda 1 | **Gate Gestor — ajustes solicitados** | Gestor | — | Critérios de aceite e rastreio PRD não visíveis na apresentação |
+| 7 | 2026-08-03 | Onda 1 | Wave1-Review v0.2 — aceite + rastreio | — | — | Matriz PRD, detalhe por Feature, critérios Epic |
+| 8 | 2026-08-03 | Onda 1 | **Gate Gestor — aprovado** | Gestor | *(pendente commit)* | Checklist completo; sem observações |
 
 ---
 

@@ -4,7 +4,7 @@
 |-------|--------|
 | **ID** | E2-F2 |
 | **Epic** | E2 — Conteúdo e identidade do piloto |
-| **Estado** | Rascunho (onda 1) |
+| **Estado** | Publicado (onda 1) |
 | **PRD** | RF-05, RF-06 |
 
 ## Descrição

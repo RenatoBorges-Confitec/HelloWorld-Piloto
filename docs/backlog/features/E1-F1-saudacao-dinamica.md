@@ -4,7 +4,7 @@
 |-------|--------|
 | **ID** | E1-F1 |
 | **Epic** | E1 — Experiência de boas-vindas |
-| **Estado** | Rascunho (onda 1) |
+| **Estado** | Publicado (onda 1) |
 | **PRD** | RF-01, RF-03, RNF-06 |
 
 ## Descrição

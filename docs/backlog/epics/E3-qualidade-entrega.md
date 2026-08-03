@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **ID** | E3 |
-| **Estado** | Rascunho (onda 1) |
+| **Estado** | Publicado (onda 1) |
 | **PRD** | § 7 (RNF-04…RNF-06), § 11, § 9 |
 | **Objetivo** | Garantir testes, documentação de execução e critérios de aceite verificáveis |
 
