@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **ID** | T-01 |
-| **Estado** | Publicado (onda 3) |
+| **Estado** | Publicado (onda 3) · DoD cumprido |
 | **Features** | E1-F1 (lógica), E1-F2 (lógica), E3-F1 |
 | **Requirements** | REQ-E1-F1-01, REQ-E1-F1-02, REQ-E1-F2-03, REQ-E1-F2-04, REQ-E3-F1-01, REQ-E3-F1-02, REQ-E3-F1-03 |
 | **Estimativa sugerida** | S |
@@ -30,7 +30,7 @@ Criar a estrutura do app, as funções puras `formatGreeting` e `normalizeName`,
 
 ## Definition of Done
 
-- [ ] `npm test` (ou equivalente) exit code 0
-- [ ] Funções exportáveis como ES modules
-- [ ] Casos: default, Maria, trim, string só espaços
-- [ ] Contrato de retorno vazio de `normalizeName` documentado no código (JSDoc ou comentário)
+- [x] `npm test` (ou equivalente) exit code 0
+- [x] Funções exportáveis como ES modules
+- [x] Casos: default, Maria, trim, string só espaços
+- [x] Contrato de retorno vazio de `normalizeName` documentado no código (JSDoc ou comentário)

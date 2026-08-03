@@ -1,0 +1,13 @@
+{
+  "name": "hello-world-piloto",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Hello World — Piloto Metodologia (app estática)",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}

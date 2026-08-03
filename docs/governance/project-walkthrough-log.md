@@ -29,6 +29,9 @@
 | 12 | 2026-08-03 | Onda 3 | Rascunho Tasks T-01…T-05 (24/24 REQs) | — | — | Fragmentos em `docs/backlog/tasks/` |
 | 13 | 2026-08-03 | Onda 3 | Apresentação HTML para revisão Analista | — | — | `presentation/offline/Wave3-Review.html` |
 | 14 | 2026-08-03 | Onda 3 | **Gate Analista — validado** | Analista | `795416b` | Checklist completo; sem observações; publicação git-only |
+| 15 | 2026-08-03 | Execução | Plano Técnico T-01 (rascunho) | — | — | `docs/plans/T-01-plano-tecnico.md` — aguarda revisão Analista |
+| 16 | 2026-08-03 | Execução | **Gate Analista — Plano T-01 autorizado** | Analista | — | Sem ajustes; implementação liberada |
+| 17 | 2026-08-03 | Execução | Implementação T-01 + Auto Review | — | *(após commit)* | Vitest 11/11; `src/greeting.js`; Node LTS instalado no ambiente |
 
 ---
 
