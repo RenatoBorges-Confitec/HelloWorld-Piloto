@@ -1,0 +1,17 @@
+{
+  "methodologyProfile": "team",
+  "projectName": "Hello World — Piloto Metodologia",
+  "versionControl": "git",
+  "gitRemote": "https://github.com/RenatoBorges-Confitec/HelloWorld-Piloto.git",
+  "backlogMode": "git-only",
+  "brandMark": "P",
+  "brandColor": "#ff5a00",
+  "backlogRoot": "docs/backlog",
+  "manifestPath": "docs/backlog/manifest.json",
+  "pbmExportPath": "docs/product-backlog-master.md",
+  "trackerPath": "presentation/offline/PBM-Tracker.html",
+  "gatesPath": "docs/governance/version-gates.md",
+  "walkthroughLogPath": "docs/governance/project-walkthrough-log.md",
+  "prdGlob": "docs/PRD-*.md",
+  "plansPath": "docs/plans"
+}

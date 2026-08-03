@@ -1,0 +1,17 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Build / deps (ajustar quando stack for definida)
+node_modules/
+dist/
+build/
+bin/
+obj/
+.env
+.env.local
