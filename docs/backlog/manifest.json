@@ -1,7 +1,7 @@
 {
   "project": "Hello World — Piloto Metodologia",
   "backlogMode": "git-only",
-  "prd": null,
+  "prd": "docs/PRD-hello-world-piloto.md",
   "currentWave": 0,
   "publishedAt": null,
   "publishCommit": null,

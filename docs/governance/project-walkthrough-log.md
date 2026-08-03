@@ -15,7 +15,9 @@
 
 | # | Data | Fase | Ação | Gate | Commit | Observação |
 |---|------|------|------|------|--------|------------|
-| — | *(iniciar após handoff)* | | | | | |
+| 1 | 2026-08-03 | PRD | Rascunho redigido (IA) | — | — | `docs/PRD-hello-world-piloto.md` v0.1 |
+| 2 | 2026-08-03 | PRD | Apresentação HTML para revisão | — | — | `presentation/offline/PRD-Review.html` |
+| 3 | 2026-08-03 | PRD | **Gate Gestor — aprovado** | Gestor | *(pendente commit)* | Checklist completo; sem observações |
 
 ---
 
@@ -26,4 +28,4 @@ Registro espelhado em `AI-Workspace/Framework/Docs/HelloWorld-Walkthrough-Log.md
 | # | Etapa | Status |
 |---|-------|--------|
 | A | Entrevista de premissas | Concluída |
-| B | Scaffold + Git + push | Ver commit inicial |
+| B | Scaffold + Git | Commit `8eaf3ff` em `main` — push OK |

@@ -1,7 +1,7 @@
 # Product Backlog Mestre — Hello World — Piloto Metodologia
 
 - **Projeto:** Hello World — Piloto Metodologia
-- **PRD de origem:** *(pendente)*
+- **PRD de origem:** `docs/PRD-hello-world-piloto.md` (v1.0 — aprovado 2026-08-03)
 - **Perfil backlog:** `git-only`
 - **Estado:** Rascunho
 - **Versão:** 0.1.0
