@@ -37,7 +37,8 @@
 | 20 | 2026-08-03 | Execução | Implementação T-02 + Auto Review | — | `4ace8c7` | UI form + Limpar; textContent; hook T-03; npm test OK |
 | 21 | 2026-08-03 | Execução | Plano Técnico T-03 (rascunho) | — | — | `docs/plans/T-03-plano-tecnico.md` — aguarda revisão Analista |
 | 22 | 2026-08-03 | Execução | **Gate Analista — Plano T-03 autorizado** | Analista | — | Sem ajustes; implementação liberada |
-| 23 | 2026-08-03 | Execução | Implementação T-03 + Auto Review | — | *(após commit)* | storage.js + 5 testes; restore no boot; npm test 16/16 |
+| 23 | 2026-08-03 | Execução | Implementação T-03 + Auto Review | — | `5c7e8a4` | storage.js + 5 testes; restore no boot; npm test 16/16 |
+| 24 | 2026-08-03 | Execução | Plano Técnico T-04 (rascunho) | — | — | `docs/plans/T-04-plano-tecnico.md` — aguarda revisão Analista |
 
 ---
 
