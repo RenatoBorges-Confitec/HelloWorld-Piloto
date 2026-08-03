@@ -17,7 +17,9 @@
 |---|------|------|------|------|--------|------------|
 | 1 | 2026-08-03 | PRD | Rascunho redigido (IA) | — | — | `docs/PRD-hello-world-piloto.md` v0.1 |
 | 2 | 2026-08-03 | PRD | Apresentação HTML para revisão | — | — | `presentation/offline/PRD-Review.html` |
-| 3 | 2026-08-03 | PRD | **Gate Gestor — aprovado** | Gestor | *(pendente commit)* | Checklist completo; sem observações |
+| 3 | 2026-08-03 | PRD | **Gate Gestor — aprovado** | Gestor | `9876883` | Checklist completo; sem observações |
+| 4 | 2026-08-03 | Onda 1 | Rascunho Epics E1–E3 + 7 Features | — | — | Fragmentos em `docs/backlog/` |
+| 5 | 2026-08-03 | Onda 1 | Apresentação HTML para revisão | — | — | `presentation/offline/Wave1-Review.html` |
 
 ---
 

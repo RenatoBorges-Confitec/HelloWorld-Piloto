@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Onda 1 — Revisão Gestor — Epics + Features</title>
+  <style>
+    :root {
+      --brand: #ff5a00; --ink: #131416; --muted: #62666d; --line: #dedede;
+      --paper: #f7f7f5; --surface: #fff; --success: #1e9a59; --success-bg: #e5f5ec;
+      --warning: #d98a16; --warning-bg: #fbf1de; --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--paper); color: var(--ink); }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 24px 20px 48px; }
+    header { display: flex; gap: 12px; align-items: center; margin-bottom: 24px; flex-wrap: wrap; }
+    .mark { width: 42px; height: 42px; border-radius: 12px 4px; background: var(--brand); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 20px; }
+    h1 { margin: 0; font-size: 1.35rem; }
+    .meta { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 0.68rem; font-weight: 700; background: var(--warning-bg); color: var(--warning); margin-top: 8px; }
+    .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 16px; overflow: hidden; }
+    .panel-head { padding: 14px 16px; border-bottom: 1px solid var(--line); font-weight: 700; }
+    .panel-body { padding: 16px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: #fafafa; font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
+    tr:last-child td { border-bottom: 0; }
+    .epic-block { border-top: 1px solid var(--line); }
+    .epic-block:first-child { border-top: 0; }
+    .epic-title { padding: 12px 16px; background: #fff9f5; font-weight: 700; font-size: 0.92rem; }
+    .feat-row { padding: 10px 16px 10px 24px; border-top: 1px solid #eee; font-size: 0.84rem; display: grid; grid-template-columns: 100px 1fr auto; gap: 8px; align-items: start; }
+    .feat-row code { color: var(--brand); font-weight: 700; }
+    .feat-path { color: var(--muted); font-size: 0.72rem; word-break: break-all; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+    .kpi small { color: var(--muted); font-size: 0.65rem; text-transform: uppercase; font-weight: 700; }
+    .kpi strong { display: block; font-size: 1.5rem; margin-top: 6px; }
+    .checklist label { display: flex; gap: 10px; padding: 10px 0; border-bottom: 1px solid #eee; font-size: 0.88rem; cursor: pointer; }
+    .checklist label:last-child { border-bottom: 0; }
+    .checklist input { accent-color: var(--brand); margin-top: 3px; }
+    .notes { width: 100%; min-height: 90px; margin-top: 12px; padding: 12px; border: 1px solid var(--line); border-radius: 8px; font-family: inherit; font-size: 0.88rem; }
+    .decisions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+    .decision { border: 2px solid var(--line); border-radius: var(--radius); padding: 16px; cursor: pointer; }
+    .decision.selected-approve { border-color: var(--success); background: var(--success-bg); }
+    .decision.selected-adjust { border-color: var(--warning); background: var(--warning-bg); }
+    .decision strong { display: block; margin-bottom: 6px; }
+    .decision span { font-size: 0.82rem; color: var(--muted); }
+    .btn { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 8px 14px; font-size: 0.82rem; cursor: pointer; font-weight: 600; margin-top: 12px; }
+    footer { margin-top: 24px; color: var(--muted); font-size: 0.75rem; }
+    @media (max-width: 700px) { .decisions { grid-template-columns: 1fr; } .feat-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">P</div>
+      <div>
+        <h1>Onda 1 — Epics + Features</h1>
+        <div class="meta">Hello World Piloto · PRD v1.0 · Gate Gestor</div>
+        <span class="badge">Rascunho — aguardando aprovação</span>
+      </div>
+    </header>
+
+    <div class="kpis">
+      <div class="kpi"><small>Epics</small><strong>3</strong></div>
+      <div class="kpi"><small>Features</small><strong>7</strong></div>
+      <div class="kpi"><small>PRD</small><strong>v1.0</strong></div>
+      <div class="kpi"><small>Gate</small><strong>Gestor</strong></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">Epics</div>
+      <table>
+        <thead><tr><th>ID</th><th>Título</th><th>Objetivo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>E1</strong></td><td>Experiência de boas-vindas</td><td>Saudação, nome, persistência</td></tr>
+          <tr><td><strong>E2</strong></td><td>Conteúdo e identidade do piloto</td><td>Layout, marca, seção informativa</td></tr>
+          <tr><td><strong>E3</strong></td><td>Qualidade e entrega</td><td>Testes, README, aceite verificável</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">Features por Epic</div>
+      <div class="epic-block">
+        <div class="epic-title">E1 — Experiência de boas-vindas</div>
+        <div class="feat-row"><code>E1-F1</code><span>Componente de saudação dinâmica</span><span class="feat-path">features/E1-F1-saudacao-dinamica.md</span></div>
+        <div class="feat-row"><code>E1-F2</code><span>Formulário de nome e validação básica</span><span class="feat-path">features/E1-F2-formulario-nome.md</span></div>
+        <div class="feat-row"><code>E1-F3</code><span>Persistência em localStorage</span><span class="feat-path">features/E1-F3-persistencia-localstorage.md</span></div>
+      </div>
+      <div class="epic-block">
+        <div class="epic-title">E2 — Conteúdo e identidade do piloto</div>
+        <div class="feat-row"><code>E2-F1</code><span>Layout e identidade visual</span><span class="feat-path">features/E2-F1-layout-identidade-visual.md</span></div>
+        <div class="feat-row"><code>E2-F2</code><span>Seção "Sobre o piloto"</span><span class="feat-path">features/E2-F2-secao-sobre-piloto.md</span></div>
+      </div>
+      <div class="epic-block">
+        <div class="epic-title">E3 — Qualidade e entrega</div>
+        <div class="feat-row"><code>E3-F1</code><span>Testes unitários da lógica de saudação</span><span class="feat-path">features/E3-F1-testes-unitarios.md</span></div>
+        <div class="feat-row"><code>E3-F2</code><span>Documentação de execução local</span><span class="feat-path">features/E3-F2-documentacao-execucao.md</span></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">Validação do Gestor</div>
+      <div class="panel-body">
+        <div class="checklist" id="reviewChecks">
+          <label><input type="checkbox" data-key="w1-epics"> 3 Epics cobrem o escopo do PRD</label>
+          <label><input type="checkbox" data-key="w1-split"> Decomposição E1/E2/E3 faz sentido</label>
+          <label><input type="checkbox" data-key="w1-features"> 7 Features são suficientes e não redundantes</label>
+          <label><input type="checkbox" data-key="w1-accept"> Critérios de aceite por Feature são claros</label>
+          <label><input type="checkbox" data-key="w1-trace"> Rastreio ao PRD (RF/RNF) está adequado</label>
+        </div>
+        <textarea class="notes" id="gestorNotes" placeholder="Ajustes: renomear Feature, mover escopo entre Epics, etc."></textarea>
+        <div class="decisions">
+          <div class="decision" id="decApprove" tabindex="0"><strong>✓ Aprovar onda 1</strong><span>Publicar backlog + PBM-Tracker</span></div>
+          <div class="decision" id="decAdjust" tabindex="0"><strong>↻ Solicitar ajustes</strong><span>Devolver ao Arquiteto</span></div>
+        </div>
+        <button class="btn" id="exportBtn" type="button">Copiar resumo da validação</button>
+        <span id="exportStatus" style="margin-left:8px;font-size:0.8rem;color:#62666d"></span>
+      </div>
+    </div>
+
+    <footer>
+      Fragmentos em <code>docs/backlog/epics/</code> e <code>docs/backlog/features/</code> ·
+      Após aprovação: commit → publicação git-only (manifest + PBM + Tracker)
+    </footer>
+  </div>
+  <script>
+  (function () {
+    "use strict";
+    var KEY = "wave1-review-hello-world";
+    function load() { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; } }
+    function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
+    var state = load();
+    state.checks = state.checks || {}; state.notes = state.notes || ""; state.decision = state.decision || "";
+    document.getElementById("gestorNotes").value = state.notes;
+    Array.prototype.forEach.call(document.querySelectorAll("#reviewChecks input"), function (inp) {
+      inp.checked = !!state.checks[inp.dataset.key];
+      inp.addEventListener("change", function () { state.checks[inp.dataset.key] = inp.checked; save(state); });
+    });
+    document.getElementById("gestorNotes").addEventListener("input", function (e) { state.notes = e.target.value; save(state); });
+    function setDec(d) {
+      state.decision = d; save(state);
+      document.getElementById("decApprove").classList.toggle("selected-approve", d === "approve");
+      document.getElementById("decAdjust").classList.toggle("selected-adjust", d === "adjust");
+    }
+    if (state.decision) setDec(state.decision);
+    document.getElementById("decApprove").addEventListener("click", function () { setDec("approve"); });
+    document.getElementById("decAdjust").addEventListener("click", function () { setDec("adjust"); });
+    document.getElementById("exportBtn").addEventListener("click", function () {
+      var lines = ["=== Validação Onda 1 — Hello World Piloto ===", "Data: " + new Date().toISOString().slice(0, 10),
+        "Decisão: " + (state.decision === "approve" ? "APROVAR" : state.decision === "adjust" ? "AJUSTES" : "(não selecionada)"), "", "Checklist:"];
+      Array.prototype.forEach.call(document.querySelectorAll("#reviewChecks label"), function (l) {
+        var c = l.querySelector("input");
+        lines.push("  [" + (c.checked ? "x" : " ") + "] " + l.textContent.trim());
+      });
+      lines.push("", "Observações:", state.notes || "(nenhuma)");
+      navigator.clipboard.writeText(lines.join("\n")).then(function () {
+        document.getElementById("exportStatus").textContent = "Copiado!";
+      }).catch(function () { prompt("Copie:", lines.join("\n")); });
+    });
+  })();
+  </script>
+</body>
+</html>
