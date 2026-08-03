@@ -28,7 +28,7 @@
 | 11 | 2026-08-03 | Onda 2 | **Gate Gestor — aprovado** | Gestor | `ca0b946` | 24 REQs; publicação git-only |
 | 12 | 2026-08-03 | Onda 3 | Rascunho Tasks T-01…T-05 (24/24 REQs) | — | — | Fragmentos em `docs/backlog/tasks/` |
 | 13 | 2026-08-03 | Onda 3 | Apresentação HTML para revisão Analista | — | — | `presentation/offline/Wave3-Review.html` |
-| 14 | 2026-08-03 | Onda 3 | **Gate Analista — validado** | Analista | *(após commit)* | Checklist completo; sem observações; publicação git-only |
+| 14 | 2026-08-03 | Onda 3 | **Gate Analista — validado** | Analista | `795416b` | Checklist completo; sem observações; publicação git-only |
 
 ---
 
