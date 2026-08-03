@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **ID** | T-03 |
-| **Estado** | Publicado (onda 3) |
+| **Estado** | Publicado (onda 3) · DoD cumprido |
 | **Features** | E1-F3 |
 | **Requirements** | REQ-E1-F3-01, REQ-E1-F3-02, REQ-E1-F3-03, REQ-E1-F3-04 |
 | **Estimativa sugerida** | S |
@@ -28,8 +28,8 @@ Persistir o último nome válido entre visitas, restaurar no load e falhar de fo
 
 ## Definition of Done
 
-- [ ] Salvar "João" → valor em `localStorage` sob `hello-piloto:name`
-- [ ] Recarregar → `Hello, João!` e campo preenchido
-- [ ] Limpar + reload → `Hello, World!`
-- [ ] Storage indisponível → UI funciona sem uncaught exception
-- [ ] Chave documentada no código
+- [x] Salvar "João" → valor em `localStorage` sob `hello-piloto:name`
+- [x] Recarregar → `Hello, João!` e campo preenchido
+- [x] Limpar + reload → `Hello, World!`
+- [x] Storage indisponível → UI funciona sem uncaught exception
+- [x] Chave documentada no código

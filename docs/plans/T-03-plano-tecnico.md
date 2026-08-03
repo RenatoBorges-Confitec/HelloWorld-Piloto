@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **Task** | T-03 |
-| **Estado** | Rascunho — aguarda revisão Analista |
+| **Estado** | Implementado — Auto Review OK · autorizado Analista |
 | **Autor** | IA (Arquiteto) |
 | **Data** | 2026-08-03 |
 | **Requirements** | REQ-E1-F3-01, REQ-E1-F3-02, REQ-E1-F3-03, REQ-E1-F3-04 |
@@ -122,12 +122,12 @@ Mock: objeto em memória com `getItem`/`setItem`/`removeItem` atribuído a `glob
 
 ## 8. Critérios de verificação (DoD)
 
-- [ ] Salvar "João" → `localStorage["hello-piloto:name"] === "João"`
-- [ ] Recarregar → `Hello, João!` e campo preenchido
-- [ ] Limpar + reload → `Hello, World!`
-- [ ] Storage indisponível → UI funciona; sem uncaught exception
-- [ ] Chave documentada (`STORAGE_KEY` + JSDoc)
-- [ ] `npm test` exit 0
+- [x] Salvar "João" → `localStorage["hello-piloto:name"] === "João"`
+- [x] Recarregar → `Hello, João!` e campo preenchido
+- [x] Limpar + reload → `Hello, World!`
+- [x] Storage indisponível → UI funciona; sem uncaught exception
+- [x] Chave documentada (`STORAGE_KEY` + JSDoc)
+- [x] `npm test` exit 0
 
 ---
 
@@ -143,7 +143,7 @@ Mock: objeto em memória com `getItem`/`setItem`/`removeItem` atribuído a `glob
 
 | Papel | Decisão | Data | Observações |
 |-------|---------|------|-------------|
-| Analista | ⬜ Revisado / autorizado · ⬜ Ajustes | | |
+| Analista | ☑ Revisado / autorizado | 2026-08-03 | Sem ajustes |
 | Arquiteto | Rascunho entregue | 2026-08-03 | |
 
 **Após autorização:** implementar T-03 → Auto Review → evidenciar DoD → registrar gate.

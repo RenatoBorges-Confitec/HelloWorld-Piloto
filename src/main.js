@@ -1,10 +1,11 @@
 import { formatGreeting, normalizeName } from "./greeting.js";
+import { loadStoredName, saveStoredName } from "./storage.js";
 
 /** @type {(name: string|null) => void} */
 let namePersistenceHandler = () => {};
 
 /**
- * Hook para T-03 (persistência). Recebe nome normalizado ou null ao limpar.
+ * Hook para persistência. Recebe nome normalizado ou null ao limpar.
  * @param {(name: string|null) => void} fn
  */
 export function setNamePersistenceHandler(fn) {
@@ -43,6 +44,10 @@ function boot() {
     notifyNameChange(null);
   }
 
+  setNamePersistenceHandler((name) => {
+    saveStoredName(name);
+  });
+
   formEl.addEventListener("submit", (event) => {
     event.preventDefault();
     applyName(nameInput.value);
@@ -52,7 +57,13 @@ function boot() {
     clearName();
   });
 
-  renderGreeting(null);
+  const restored = loadStoredName();
+  if (restored) {
+    nameInput.value = restored;
+    renderGreeting(restored);
+  } else {
+    renderGreeting(null);
+  }
 }
 
 boot();
