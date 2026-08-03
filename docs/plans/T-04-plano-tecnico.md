@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **Task** | T-04 |
-| **Estado** | Rascunho — aguarda revisão Analista |
+| **Estado** | Implementado — Auto Review OK · autorizado Analista |
 | **Autor** | IA (Arquiteto) |
 | **Data** | 2026-08-03 |
 | **Requirements** | REQ-E2-F1-01, REQ-E2-F1-02, REQ-E2-F1-03, REQ-E2-F2-01, REQ-E2-F2-02, REQ-E2-F2-03 |
@@ -99,11 +99,11 @@ Remover `<style>` inline atual de `index.html` (migrar para `styles.css`).
 
 ## 8. Critérios de verificação (DoD)
 
-- [ ] Marca “P” e `#ff5a00` visíveis no header
-- [ ] Viewports 375px e 1280px sem overflow horizontal
-- [ ] Título “Sobre o piloto” abaixo do formulário/saudação
-- [ ] Texto menciona Gestor, Analista, IA e caráter fictício/piloto
-- [ ] `npm test` exit 0
+- [x] Marca “P” e `#ff5a00` visíveis no header
+- [x] Viewports 375px e 1280px sem overflow horizontal
+- [x] Título “Sobre o piloto” abaixo do formulário/saudação
+- [x] Texto menciona Gestor, Analista, IA e caráter fictício/piloto
+- [x] `npm test` exit 0
 
 ---
 
@@ -119,7 +119,7 @@ Remover `<style>` inline atual de `index.html` (migrar para `styles.css`).
 
 | Papel | Decisão | Data | Observações |
 |-------|---------|------|-------------|
-| Analista | ⬜ Revisado / autorizado · ⬜ Ajustes | | |
+| Analista | ☑ Revisado / autorizado | 2026-08-03 | Seguir com implementação |
 | Arquiteto | Rascunho entregue | 2026-08-03 | |
 
 **Após autorização:** implementar T-04 → Auto Review → evidenciar DoD → registrar gate.

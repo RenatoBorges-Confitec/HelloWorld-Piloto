@@ -14,8 +14,10 @@
 | Implementação — Task T-02 | 2026-08-03 | `4ace8c7` | Analista | — |
 | Plano Técnico — Task T-03 | 2026-08-03 | `5c7e8a4` | Analista | — |
 | Implementação — Task T-03 | 2026-08-03 | `5c7e8a4` | Analista | — |
-| Plano Técnico — Task T-04 | | | Analista | — |
-| Implementação — Task T-04 | | | Analista | — |
+| Plano Técnico — Task T-04 | 2026-08-03 | *(após commit impl.)* | Analista | — |
+| Implementação — Task T-04 | 2026-08-03 | *(após commit impl.)* | Analista | — |
+| Plano Técnico — Task [id] | | | Analista | — |
+| Implementação — Task [id] | | | Analista | — |
 
 ## Histórico de publicações (git-only)
 
