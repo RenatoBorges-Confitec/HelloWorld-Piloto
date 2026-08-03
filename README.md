@@ -8,23 +8,58 @@ Projeto **fictício** para validar a metodologia de equipe (Gestor · Analista �
 | Backlog | `git-only` — `docs/backlog/` + PBM-Tracker |
 | Repositório | [GitHub](https://github.com/RenatoBorges-Confitec/HelloWorld-Piloto) (privado) |
 
-## Estrutura
+## Executar a aplicação
+
+Pré-requisito opcional para servidor local: **Node.js ≥ 18**.
+
+1. Abra um terminal na raiz do repositório.
+2. Execute: `npx --yes serve .`
+3. Abra no browser a URL indicada (ex.: `http://localhost:3000`).
+
+**Alternativa:** abrir `index.html` diretamente no browser (`file://`). Se os módulos ES não carregarem, use a opção com `serve`.
+
+## Testes
+
+Pré-requisitos: **Node.js ≥ 18** e npm.
+
+1. `npm install`
+2. `npm test`
+
+A suite Vitest deve encerrar com exit code 0 (funções de saudação e persistência).
+
+## Estrutura do produto
+
+```text
+index.html              ← UI (markup)
+src/
+  main.js               ← wire DOM / eventos
+  greeting.js           ← lógica pura (saudação / normalize)
+  storage.js            ← persistência localStorage
+  styles.css            ← identidade visual
+tests/
+  greeting.test.js
+  storage.test.js
+package.json            ← script "test"
+vitest.config.js
+```
+
+## Estrutura da metodologia
 
 ```text
 docs/
-  PRD-*.md              ← especificação (fonte da verdade)
-  product-backlog-master.md  ← export gerado na publicação
-  backlog/              ← fragmentos + manifest.json
-  plans/                ← planos técnicos (execução)
-  governance/           ← gates e log do piloto
+  PRD-*.md                    ← especificação (fonte da verdade)
+  product-backlog-master.md   ← export gerado na publicação
+  backlog/                    ← fragmentos + manifest.json
+  plans/                      ← planos técnicos (execução)
+  governance/                 ← gates e log do piloto
 presentation/offline/
-  PBM-Tracker.html      ← portal offline do Gestor
-AGENTS.md               ← regras da metodologia embarcadas
+  PBM-Tracker.html            ← portal offline do Gestor
+AGENTS.md                     ← regras da metodologia embarcadas
 project-config.json
 ```
 
-## Próximo passo
+## Referências
 
-Abrir **esta pasta** no Cursor (janela do **Arquiteto do produto**). Ler `docs/governance/HANDOFF.md` e `AGENTS.md`.
-
-Setup realizado pelo AI-Workspace em 2026-08-03.
+- Metodologia: `AGENTS.md`
+- Handoff e log: `docs/governance/`
+- Tracker: `presentation/offline/PBM-Tracker.html`

@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **ID** | T-05 |
-| **Estado** | Publicado (onda 3) |
+| **Estado** | Publicado (onda 3) · DoD cumprido |
 | **Features** | E3-F2 |
 | **Requirements** | REQ-E3-F2-01, REQ-E3-F2-02, REQ-E3-F2-03 |
 | **Estimativa sugerida** | S |
@@ -26,6 +26,6 @@ Documentar no README como abrir a app, rodar testes e onde está a lógica vs. a
 
 ## Definition of Done
 
-- [ ] README com passos para ver a página funcionando
-- [ ] Comando de teste e pré-requisitos listados
-- [ ] Estrutura de diretórios documentada
+- [x] README com passos para ver a página funcionando
+- [x] Comando de teste e pré-requisitos listados
+- [x] Estrutura de diretórios documentada

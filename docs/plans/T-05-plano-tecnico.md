@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **Task** | T-05 |
-| **Estado** | Rascunho — aguarda revisão Analista |
+| **Estado** | Implementado — Auto Review OK · autorizado Analista |
 | **Autor** | IA (Arquiteto) |
 | **Data** | 2026-08-03 |
 | **Requirements** | REQ-E3-F2-01, REQ-E3-F2-02, REQ-E3-F2-03 |
@@ -98,10 +98,10 @@ package.json        ← script "test"
 
 ## 5. Critérios de verificação (DoD)
 
-- [ ] README com passos para ver a página funcionando
-- [ ] Comando de teste e pré-requisitos listados
-- [ ] Estrutura de diretórios do app documentada (lógica vs UI)
-- [ ] `npm test` exit 0
+- [x] README com passos para ver a página funcionando
+- [x] Comando de teste e pré-requisitos listados
+- [x] Estrutura de diretórios do app documentada (lógica vs UI)
+- [x] `npm test` exit 0
 
 ---
 
@@ -117,7 +117,7 @@ package.json        ← script "test"
 
 | Papel | Decisão | Data | Observações |
 |-------|---------|------|-------------|
-| Analista | ⬜ Revisado / autorizado · ⬜ Ajustes | | |
+| Analista | ☑ Revisado / autorizado | 2026-08-03 | Seguir implementação |
 | Arquiteto | Rascunho entregue | 2026-08-03 | |
 
 **Após autorização:** implementar T-05 → Auto Review → evidenciar DoD → registrar gate. MVP documentado completo.

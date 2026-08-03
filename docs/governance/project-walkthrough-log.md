@@ -42,6 +42,8 @@
 | 25 | 2026-08-03 | Execução | **Gate Analista — Plano T-04 autorizado** | Analista | — | Seguir com implementação |
 | 26 | 2026-08-03 | Execução | Implementação T-04 + Auto Review | — | `1110e2d` | Header P/#ff5a00; Sobre o piloto; styles.css; npm test OK |
 | 27 | 2026-08-03 | Execução | Plano Técnico T-05 (rascunho) | — | — | `docs/plans/T-05-plano-tecnico.md` — aguarda revisão Analista |
+| 28 | 2026-08-03 | Execução | **Gate Analista — Plano T-05 autorizado** | Analista | — | Seguir implementação |
+| 29 | 2026-08-03 | Execução | Implementação T-05 + Auto Review | — | *(após commit)* | README execução/testes/estrutura; MVP Tasks T-01…T-05 |
 
 ---
 
