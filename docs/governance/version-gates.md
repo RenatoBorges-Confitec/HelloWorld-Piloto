@@ -15,4 +15,5 @@
 
 | Data | Commit | Onda / escopo | manifest | PBM-Tracker |
 |---|---|---|---|---|
+| 2026-08-03 | `a9bf3a2` | Onda 1 — E1–E3 + 7 Features | atualizado | sim |
 | 2026-08-03 | `ca0b946` | Onda 2 — 24 REQs / 7 Features | atualizado | sim |
