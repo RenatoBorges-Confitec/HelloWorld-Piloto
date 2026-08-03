@@ -31,7 +31,8 @@
 | 14 | 2026-08-03 | Onda 3 | **Gate Analista — validado** | Analista | `795416b` | Checklist completo; sem observações; publicação git-only |
 | 15 | 2026-08-03 | Execução | Plano Técnico T-01 (rascunho) | — | — | `docs/plans/T-01-plano-tecnico.md` — aguarda revisão Analista |
 | 16 | 2026-08-03 | Execução | **Gate Analista — Plano T-01 autorizado** | Analista | — | Sem ajustes; implementação liberada |
-| 17 | 2026-08-03 | Execução | Implementação T-01 + Auto Review | — | *(após commit)* | Vitest 11/11; `src/greeting.js`; Node LTS instalado no ambiente |
+| 17 | 2026-08-03 | Execução | Implementação T-01 + Auto Review | — | `9056f1d` | Vitest 11/11; `src/greeting.js`; Node LTS no ambiente |
+| 18 | 2026-08-03 | Execução | Plano Técnico T-02 (rascunho) | — | — | `docs/plans/T-02-plano-tecnico.md` — aguarda revisão Analista |
 
 ---
 

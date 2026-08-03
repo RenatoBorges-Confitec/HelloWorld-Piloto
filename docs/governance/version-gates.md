@@ -8,8 +8,10 @@
 | Backlog onda 1 | 2026-08-03 | `a9bf3a2` | Gestor | Publicar Git |
 | Backlog onda 2 — todas Features | 2026-08-03 | `ca0b946` | Gestor | Publicar Git |
 | Backlog onda 3 — Tasks T-01…T-05 | 2026-08-03 | `795416b` | Analista | Publicar Git |
-| Plano Técnico — Task T-01 | 2026-08-03 | *(após commit impl.)* | Analista | — |
-| Implementação — Task T-01 | 2026-08-03 | *(após commit impl.)* | Analista | — |
+| Plano Técnico — Task T-01 | 2026-08-03 | `9056f1d` | Analista | — |
+| Implementação — Task T-01 | 2026-08-03 | `9056f1d` | Analista | — |
+| Plano Técnico — Task T-02 | | | Analista | — |
+| Implementação — Task T-02 | | | Analista | — |
 
 ## Histórico de publicações (git-only)
 
