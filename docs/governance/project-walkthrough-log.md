@@ -33,6 +33,8 @@
 | 16 | 2026-08-03 | Execução | **Gate Analista — Plano T-01 autorizado** | Analista | — | Sem ajustes; implementação liberada |
 | 17 | 2026-08-03 | Execução | Implementação T-01 + Auto Review | — | `9056f1d` | Vitest 11/11; `src/greeting.js`; Node LTS no ambiente |
 | 18 | 2026-08-03 | Execução | Plano Técnico T-02 (rascunho) | — | — | `docs/plans/T-02-plano-tecnico.md` — aguarda revisão Analista |
+| 19 | 2026-08-03 | Execução | **Gate Analista — Plano T-02 autorizado** | Analista | — | Sem ajustes; implementação liberada |
+| 20 | 2026-08-03 | Execução | Implementação T-02 + Auto Review | — | *(após commit)* | UI form + Limpar; textContent; hook T-03; npm test OK |
 
 ---
 

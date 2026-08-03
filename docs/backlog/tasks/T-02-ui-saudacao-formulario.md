@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **ID** | T-02 |
-| **Estado** | Publicado (onda 3) |
+| **Estado** | Publicado (onda 3) · DoD cumprido |
 | **Features** | E1-F1 (UI), E1-F2 |
 | **Requirements** | REQ-E1-F1-01, REQ-E1-F1-02, REQ-E1-F1-03, REQ-E1-F2-01, REQ-E1-F2-02, REQ-E1-F2-03, REQ-E1-F2-04, REQ-E1-F2-05 |
 | **Estimativa sugerida** | M |
@@ -29,9 +29,9 @@ Montar a área interativa da página: exibir saudação, capturar nome, confirma
 
 ## Definition of Done
 
-- [ ] Load sem nome → `Hello, World!`
-- [ ] Salvar "Ana" → `Hello, Ana!` sem reload
-- [ ] `"  Maria  "` → `Hello, Maria!`
-- [ ] Salvar vazio → `Hello, World!`
-- [ ] Limpar → campo vazio + saudação padrão
-- [ ] Nome com tags HTML exibido como texto literal
+- [x] Load sem nome → `Hello, World!`
+- [x] Salvar "Ana" → `Hello, Ana!` sem reload
+- [x] `"  Maria  "` → `Hello, Maria!`
+- [x] Salvar vazio → `Hello, World!`
+- [x] Limpar → campo vazio + saudação padrão
+- [x] Nome com tags HTML exibido como texto literal

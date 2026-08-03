@@ -3,7 +3,7 @@
 | Campo | Valor |
 |-------|--------|
 | **Task** | T-02 |
-| **Estado** | Rascunho — aguarda revisão Analista |
+| **Estado** | Implementado — Auto Review OK · autorizado Analista |
 | **Autor** | IA (Arquiteto) |
 | **Data** | 2026-08-03 |
 | **Requirements** | REQ-E1-F1-01, REQ-E1-F1-02, REQ-E1-F1-03, REQ-E1-F2-01, REQ-E1-F2-02, REQ-E1-F2-03, REQ-E1-F2-04, REQ-E1-F2-05 |
@@ -127,13 +127,13 @@ Ou comentário `// T-03: persist here` + função stub vazia — Analista escolh
 
 ## 7. Critérios de verificação (DoD)
 
-- [ ] Load → `Hello, World!`
-- [ ] Salvar `Ana` → `Hello, Ana!` sem reload
-- [ ] Salvar `  Maria  ` → `Hello, Maria!`
-- [ ] Salvar vazio / só espaços → `Hello, World!`
-- [ ] Limpar → campo vazio + `Hello, World!`
-- [ ] Nome com tags HTML → texto literal, sem script
-- [ ] `npm test` exit 0
+- [x] Load → `Hello, World!`
+- [x] Salvar `Ana` → `Hello, Ana!` sem reload
+- [x] Salvar `  Maria  ` → `Hello, Maria!`
+- [x] Salvar vazio / só espaços → `Hello, World!`
+- [x] Limpar → campo vazio + `Hello, World!`
+- [x] Nome com tags HTML → texto literal, sem script
+- [x] `npm test` exit 0
 
 ---
 
@@ -149,7 +149,7 @@ Ou comentário `// T-03: persist here` + função stub vazia — Analista escolh
 
 | Papel | Decisão | Data | Observações |
 |-------|---------|------|-------------|
-| Analista | ⬜ Revisado / autorizado · ⬜ Ajustes | | |
+| Analista | ☑ Revisado / autorizado | 2026-08-03 | Sem ajustes |
 | Arquiteto | Rascunho entregue | 2026-08-03 | |
 
 **Após autorização:** implementar T-02 → Auto Review → evidenciar DoD → registrar gate.
