@@ -6,7 +6,7 @@
 - **Estado:** Onda 2 publicada
 - **Versão:** 0.3.0
 - **Data publicação:** 2026-08-03
-- **Commit publicação:** *(preenchido após commit)*
+- **Commit publicação:** `ca0b946`
 
 > **Export gerado** a partir de `docs/backlog/manifest.json`. Fonte operacional: fragmentos em `docs/backlog/`.
 
