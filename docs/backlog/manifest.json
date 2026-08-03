@@ -4,7 +4,7 @@
   "prd": "docs/PRD-hello-world-piloto.md",
   "currentWave": 1,
   "publishedAt": "2026-08-03",
-  "publishCommit": null,
+  "publishCommit": "a9bf3a2",
   "items": [
     {
       "type": "epic",

@@ -5,7 +5,7 @@
 | Gate | Data | Commit (SHA) | Responsável | Publicação |
 |---|---|---|---|---|
 | PRD aprovado | 2026-08-03 | `9876883` | Gestor | — |
-| Backlog onda 1 | 2026-08-03 | *(pendente commit)* | Gestor | Publicar Git |
+| Backlog onda 1 | 2026-08-03 | `a9bf3a2` | Gestor | Publicar Git |
 | Backlog onda 2 — Feature [id] | | | Gestor | Publicar Git |
 | Backlog onda 3 — Requirement [id] | | | Analista | Publicar Git |
 | Plano Técnico — Task [id] | | | Analista | — |
@@ -15,4 +15,4 @@
 
 | Data | Commit | Onda / escopo | manifest | PBM-Tracker |
 |---|---|---|---|---|
-| | | | atualizado | sim / não |
+| 2026-08-03 | `a9bf3a2` | Onda 1 — E1–E3 + 7 Features | atualizado | sim |
